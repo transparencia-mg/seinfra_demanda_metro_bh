@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 91.899,
+  "time": 64.412,
   "errors": [],
   "tasks": [
     {
@@ -68,7 +68,7 @@
           "rows": 388864
         }
       },
-      "time": 7.634,
+      "time": 5.461,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -161,7 +161,7 @@
           "rows": 454215
         }
       },
-      "time": 8.968,
+      "time": 6.29,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -254,7 +254,7 @@
           "rows": 477923
         }
       },
-      "time": 9.368,
+      "time": 6.617,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -347,7 +347,7 @@
           "rows": 400542
         }
       },
-      "time": 7.902,
+      "time": 5.527,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -440,7 +440,7 @@
           "rows": 498512
         }
       },
-      "time": 9.933,
+      "time": 6.878,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -533,7 +533,7 @@
           "rows": 470482
         }
       },
-      "time": 9.343,
+      "time": 6.563,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -626,7 +626,7 @@
           "rows": 437726
         }
       },
-      "time": 8.62,
+      "time": 6.023,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -719,7 +719,7 @@
           "rows": 492008
         }
       },
-      "time": 9.724,
+      "time": 6.772,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -812,7 +812,7 @@
           "rows": 481393
         }
       },
-      "time": 9.59,
+      "time": 6.711,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -905,7 +905,7 @@
           "rows": 509311
         }
       },
-      "time": 10.727,
+      "time": 7.507,
       "scope": [
         "hash-count-error",
         "byte-count-error",
